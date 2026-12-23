@@ -1,6 +1,7 @@
 <h1 align="center">Huda Choirul Anam</h1>
 <p align="center">
-  <b>AI Manager · AI Systems Architect · Infrastructure & Network Engineering Lead</b><br/>
+  <b>AI Manager · AI Systems Architect · AI Transformation Lead · AI Business Process Consultant</b><br/>
+  <sub>AI Product Manager · Intelligent Automation Architect · AI Governance Lead · Infrastructure & Network Engineering Lead</sub><br/>
   <sub>Building AI capability that actually ships, from model routing and autonomous agents down to the network and servers they run on.</sub>
 </p>
 
@@ -20,7 +21,9 @@ I lead and build **AI programs end to end**. That means setting the strategy, ma
 Most AI managers stop at the slide deck, and most engineers stop at the model. I work across the whole stack: **business goal → AI use case → model and agent design → evaluation → deployment → network, servers, and operations.** I also run IT and ISP infrastructure in production, so I know what it takes to keep AI systems reliable, secure, and cost-efficient in practice.
 
 ```text
-Role focus : AI Manager · Head of AI / AI Lead · AI Solutions Architect · Platform & Infra Lead
+Role focus : AI Manager · AI Systems Architect · Head of AI · AI Transformation Lead
+             AI Product Manager · AI Business Process Consultant · Intelligent Automation Architect
+             AI Governance & Risk Lead · AI Solutions Architect · Platform & Infra Lead
 Strengths  : AI strategy · agentic systems · LLMOps · multi-model routing · evaluation · infra & networking
 Principle  : Evidence over claims. If you can't measure it, it isn't done.
 ```
@@ -35,6 +38,23 @@ Principle  : Evidence over claims. If you can't measure it, it isn't done.
 - **Vendor & Cost Management**: Multi-provider LLM strategy (OpenAI, Anthropic, Google, NVIDIA NIM, OpenRouter, open-weight models) with health-aware routing and free-tier-first cost control.
 - **Stakeholder Communication**: Explain complex AI trade-offs in business terms to executives, clients, and non-technical teams.
 - **Evaluation-Driven Culture**: Benchmarks, regression evals, and evidence ledgers decide what ships, not hype.
+
+---
+
+### 💼 AI for Business Process & Transformation
+
+| Role | What I deliver |
+| :--- | :--- |
+| **AI Transformation Lead** | Company-wide AI adoption roadmaps, change management, AI maturity assessment, and operating-model redesign. |
+| **AI Business Process Consultant** | Process discovery and mapping (BPMN), finding AI/automation opportunities, and redesigning workflows around AI. |
+| **Intelligent Automation Architect** | AI agents + RPA + workflow engines (n8n, APIs, chat channels) that automate end-to-end business processes. |
+| **AI Product Manager** | Turning business problems into AI products: PRDs, user journeys, MVP scoping, success metrics, and iteration. |
+| **AI Business Analyst / ROI Strategist** | Business cases, cost-benefit and TCO analysis, KPI design, and measuring AI impact on revenue, cost, and speed. |
+| **AI Governance & Risk Lead** | AI policies, compliance (data privacy / PDP law), model risk controls, audit trails, and responsible-AI frameworks. |
+| **AI Operations (AIOps) Manager** | Running AI in production: SLAs, monitoring, incident response, vendor and cost control. |
+| **Digital Transformation Consultant** | Modernizing operations for SMEs, schools, ISPs, and enterprises with AI-enabled systems. |
+
+**Business areas I apply AI to:** customer service & chatbots · sales & marketing automation · document processing (OCR / IDP) · finance & billing · HR & recruitment · ISP/telecom operations · education administration · knowledge management · decision support & analytics.
 
 ---
 
@@ -147,8 +167,9 @@ Principle  : Evidence over claims. If you can't measure it, it isn't done.
 
 ### 🤝 Open To
 
-- **Leadership roles**: AI Manager, Head of AI / AI Lead, AI Solutions Architect, Engineering Manager (AI/Platform)
-- **Consulting & advisory**: AI strategy and adoption, agentic system design, LLM cost optimization, AI infrastructure
+- **Leadership roles**: AI Manager, AI Systems Architect, Head of AI / AI Lead, AI Transformation Lead, AI Product Manager, Engineering Manager (AI/Platform)
+- **Business & process roles**: AI Business Process Consultant, Intelligent Automation Architect, AI Business Analyst, AI Governance & Risk Lead, Digital Transformation Consultant
+- **Consulting & advisory**: AI strategy and adoption, business process automation, AI ROI assessment, agentic system design, LLM cost optimization, AI infrastructure
 - **Collaboration**: open-source AI agents, MCP tooling, inference infrastructure, and network automation
 
 ---
